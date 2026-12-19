@@ -13,7 +13,8 @@ To write a Python program that calculates the **sum of all elements** in a list.
     print(sum(items))
 
 ## Output
-    526
+<img width="1282" height="171" alt="image" src="https://github.com/user-attachments/assets/b283e1f4-f2e6-422c-9aa0-512d3d106142" />
+
 
 ## Result
 Thus, the python program was executed successfully
