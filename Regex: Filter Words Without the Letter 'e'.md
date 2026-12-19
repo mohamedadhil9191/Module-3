@@ -23,7 +23,7 @@ To write a Python program that filters out and returns all elements from a list 
       print("Words without 'e':", l1)
 
 ## Output
-      Words without 'e': ['goal', 'sit']
+<img width="492" height="196" alt="image" src="https://github.com/user-attachments/assets/56cd761b-67f0-4c1e-b415-b9571dffded6" />
 
 ## Result
 Thus, the python program was executed successfully.
